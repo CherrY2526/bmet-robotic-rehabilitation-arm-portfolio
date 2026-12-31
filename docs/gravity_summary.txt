@@ -1,0 +1,4 @@
+Static shoulder peak, sampled: 0.108 N*m
+Static elbow peak, sampled: 0.024 N*m
+Published stall torque at 4.8 V: 0.373 N*m (not continuous-duty rating)
+Assumptions: fully dense PETG 1.27g/cm3; elbow servo 48.8g; bearing 12g; horn 4g; 20g+15g hardware allowances; zero added payload.

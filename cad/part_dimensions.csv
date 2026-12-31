@@ -1,0 +1,16 @@
+part,quantity,bbox_x_mm,bbox_y_mm,bbox_z_mm,volume_mm3,solid_PETG_mass_g_each
+P01_base_plate,1,150.0,130.0,6.01,115927.43,147.23
+P02_servo_deck,1,150.0,130.0,5.01,91978.03,116.81
+P03_base_standoff,4,12.01,12.02,30.02,2915.79,3.7
+P04_yaw_support_ring,1,112.11,112.16,11.71,45727.64,58.07
+P05_yaw_rotor,1,116.11,116.16,5.22,51565.28,65.49
+P06_shoulder_yoke,1,81.0,64.0,71.01,66740.95,84.76
+P07_upper_drive_rail,1,144.5,36.02,5.07,16887.34,21.45
+P08_upper_idler_rail,1,124.0,42.07,7.58,23164.08,29.42
+P09_upper_tie_spacer,2,9.01,9.01,80.02,4363.04,5.54
+P10_pivot_spacer,2,11.51,11.52,12.02,581.41,0.74
+P11_forearm_drive_rail,1,95.06,36.05,5.07,10211.84,12.97
+P12_forearm_idler_rail,1,91.02,28.04,5.05,8922.48,11.33
+P13_forearm_tie_spacer,1,9.01,9.01,46.02,2508.75,3.19
+P14_tip_marker,1,18.0,10.0,46.01,7862.36,9.99
+P15_interface_fit_coupon,1,145.0,42.0,5.04,23195.68,29.46

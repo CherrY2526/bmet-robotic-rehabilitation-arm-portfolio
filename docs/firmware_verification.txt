@@ -1,0 +1,22 @@
+PASS factory calibration lock
+PASS reversed endpoint mapping
+PASS no arm with stop loop open
+PASS no arm with invalid feedback
+PASS arm at sensed pose without deliberate movement
+PASS all joint limits enforced
+PASS valid target accepted
+PASS late loop step cannot jump
+PASS minimum tick period
+PASS open loop latches fault
+PASS clear requires disarm and explicit rearm
+PASS feedback rail fault
+PASS rearm after invalid sensor corrected
+PASS persistent tracking mismatch faults
+PASS synthetic good tracking settles
+PASS software stop inhibits motion
+PASS millis wraparound
+PASS strict parser
+18 host logic checks passed.
+PASS main sketch host integration (factory lock, stop latch, clear)
+PASS calibration sketch host integration (increment limit, open loop detach)
+20 host checks passed; mock Arduino interfaces are not AVR compilation.

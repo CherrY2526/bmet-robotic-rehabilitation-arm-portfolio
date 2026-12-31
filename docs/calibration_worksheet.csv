@@ -1,0 +1,4 @@
+axis,physical_lo_deg,physical_hi_deg,home_deg,measured_pulse_at_lo_us,measured_pulse_at_hi_us,measured_adc_at_lo,measured_adc_at_hi,midpoint_measured_deg,midpoint_expected_deg,check_direction,notes
+Yaw,-35,35,0,,,,,,,,
+Shoulder,55,95,75,,,,,,,,
+Elbow flexion,15,65,40,,,,,,,,

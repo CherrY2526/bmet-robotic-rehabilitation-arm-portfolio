@@ -1,0 +1,16 @@
+PASS P01_base_plate.stl: 1284 triangles, closed edge incidence
+PASS P02_servo_deck.stl: 2796 triangles, closed edge incidence
+PASS P03_base_standoff.stl: 408 triangles, closed edge incidence
+PASS P04_yaw_support_ring.stl: 2056 triangles, closed edge incidence
+PASS P05_yaw_rotor.stl: 2340 triangles, closed edge incidence
+PASS P06_shoulder_yoke.stl: 2498 triangles, closed edge incidence
+PASS P07_upper_drive_rail.stl: 2576 triangles, closed edge incidence
+PASS P08_upper_idler_rail.stl: 1572 triangles, closed edge incidence
+PASS P09_upper_tie_spacer.stl: 408 triangles, closed edge incidence
+PASS P10_pivot_spacer.stl: 408 triangles, closed edge incidence
+PASS P11_forearm_drive_rail.stl: 1820 triangles, closed edge incidence
+PASS P12_forearm_idler_rail.stl: 928 triangles, closed edge incidence
+PASS P13_forearm_tie_spacer.stl: 408 triangles, closed edge incidence
+PASS P14_tip_marker.stl: 220 triangles, closed edge incidence
+PASS P15_interface_fit_coupon.stl: 2624 triangles, closed edge incidence
+15 STL meshes passed closed-edge-incidence checks (not a slicer or strength validation).

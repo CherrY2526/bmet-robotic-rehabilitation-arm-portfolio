@@ -1,0 +1,2 @@
+rehab-arm/docs/demo/normal.csv completion_ms=12400 tracking_fault_ms=0 max_command_estimate_difference_deg=2.50
+rehab-arm/docs/demo/blocked.csv completion_ms=0 tracking_fault_ms=2700 max_command_estimate_difference_deg=24.00

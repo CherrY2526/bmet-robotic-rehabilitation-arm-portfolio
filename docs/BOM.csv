@@ -1,0 +1,40 @@
+ID,Component,Qty,Spec or fit notes
+P01,Base plate,1,Print PETG; 150 x 130 x 6 mm
+P02,Servo deck,1,Print PETG; D125F mount cutout
+P03,Base standoff,4,Print PETG; 30 mm length; M4 through hole
+P04,Yaw support ring,1,Print PETG; nominal 11.5 mm height; add measured PTFE shim
+P05,Yaw rotor,1,Print PETG; 116 mm nominal diameter
+P06,Shoulder yoke,1,Print PETG; 48 mm center height; support servo and idler
+P07,Upper drive rail,1,Print PETG; 85 mm joint spacing
+P08,Upper idler rail,1,Print PETG; 85 mm joint spacing
+P09,Upper tie spacer,2,Print PETG; 80 mm length
+P10,Pivot spacer,2,Print PETG; 12 mm nominal; adjust after fit
+P11,Forearm drive rail,1,Print PETG; 65 mm pivot-to-marker spacing
+P12,Forearm idler rail,1,Print PETG; 65 mm pivot-to-marker spacing
+P13,Forearm tie spacer,1,Print PETG; 46 mm length
+P14,Tip marker,1,Print PETG; bright color; no payload
+P15,Interface fit coupon,1,Print before full arm; servo bearing and horn interfaces
+E01,Arduino Uno R3 or compatible,1,USB powered logic only; 5 V board
+E02,Adafruit 1404 D125F feedback servo,3,Positional servo with fourth analog feedback conductor; use supplied horns and center screws
+E03,Regulated 5 V DC supply,1,Provisional 5 A size; verify measured current and ratings before use; enclosed listed adapter
+E04,DC disconnect switch,1,Rated for full measured DC current; physically disconnect servo rail
+E05,Normally-closed stop contacts,1,Separate dry contact loop for D2 to ground; not safety rated
+E06,Fused DC distribution terminals,1,Rated for current; choose fuse to protect purchased power wiring based on measured demands
+E07,47 kOhm resistors,6,Two matched 1% per feedback divider
+E08,100 nF ceramic capacitors,3,A0-A2 to ground after divider
+E09,470-1000 uF electrolytic capacitor,1,At servo rail; >=10 V polarized; optional bulk starting value verify voltage and polarity
+E10,USB cable and terminal wiring,1 set,Common star ground; servo extensions and strain relief; no motor current via breadboard
+M01,608 bearings,2,8 x 22 x 7 mm; use coupon to verify fit
+M02,M4 x 50 bolts with washers and locknuts,4,Base stack; confirm length with actual shims
+M03,M4 x 16 bolts washers and locknuts,4,Yoke to rotor; ensure underside clearance
+M04,M3 x 20 bolts washers and nuts,4,Ring to deck; countersunk pocket clearance; heads recessed
+M05,Servo mount hardware,12,M3 screws washers and nuts or appropriate supplied hardware; verify flange slot and fit
+M06,Stock servo horns and center screws,3 sets,Do not print a servo spline; match stock horn screw holes to P15 coupon
+M07,Horn-to-link screws and nuts,3 sets,Use at least two appropriate opposing fasteners per horn; fit actual stock horn; avoid motor case
+M08,M8 x 40 partially threaded bolts washers and locknuts,2,Smooth grip across bearing; actual length to suit measured stack; inner-race washers only
+M09,M3 bearing-retainer screws with wide washers and locknuts,4,Washers at both faces overlap outer race only; no center contact
+M10,M3 threaded rods and locknuts,4,Two ~100 mm upper ties; two ~65 mm forearm ties; trim/deburr to fit
+M11,PTFE low friction adhesive strips,1 set,Nominal 0.5 mm shim; fit ring height so rotor just supported without bind
+M12,Rubber feet and bench clamp or bolts,1 set,Secure base to bench before any powered movement
+M13,Cable straps and flexible sleeves,1 set,External service loops; no wires through moving pinch interfaces
+M14,Mechanical support or catch cradle,1,Keep arm supported before de-energizing; off-the-shelf nonhuman-contact bench block
